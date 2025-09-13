@@ -1,0 +1,46 @@
+[versions]
+agp = "8.7.3"                          # Android Gradle Plugin
+kotlin = "1.9.22"                      # Kotlin version (optional)
+appcompat = "1.7.0"                    # AndroidX AppCompat
+material = "1.12.0"                    # Material Components
+activity = "1.9.3"                     # AndroidX Activity
+constraintlayout = "2.2.0"             # ConstraintLayout
+litert = "1.0.1"                       # TensorFlow Lite
+lottie = "6.4.0"                       # Lottie Animation (updated to latest stable)
+commonsMath = "3.6.1"                  # Apache Commons Math
+junit = "4.13.2"                       # JUnit 4
+extJunit = "1.1.5"                     # AndroidX JUnit
+espressoCore = "3.5.1"                 # Espresso
+tensorflowLite = "2.14.0"
+tensorflowLiteSupport = "0.1.0"
+tensorflowLiteMetadata = "0.1.0"
+tensorflowLiteGpu = "2.3.0"              # Standard TensorFlow Lite
+
+[libraries]
+# AndroidX Components
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+
+# Machine Learning
+litert = { group = "com.google.ai.edge.litert", name = "litert", version.ref = "litert" }
+tensorflow-lite = { group = "org.tensorflow", name = "tensorflow-lite", version.ref = "tensorflowLite" }
+
+# Animation
+lottie = { group = "com.airbnb.android", name = "lottie", version.ref = "lottie" }
+
+# Math Utilities
+apache-commons = { group = "org.apache.commons", name = "commons-math3", version.ref = "commonsMath" }
+
+# Testing
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "extJunit" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+tensorflow-lite-support = { group = "org.tensorflow", name = "tensorflow-lite-support", version.ref = "tensorflowLiteSupport" }
+tensorflow-lite-metadata = { group = "org.tensorflow", name = "tensorflow-lite-metadata", version.ref = "tensorflowLiteMetadata" }
+tensorflow-lite-gpu = { group = "org.tensorflow", name = "tensorflow-lite-gpu", version.ref = "tensorflowLiteGpu" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
